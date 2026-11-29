@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Blackthornes Tradeskills - 冲级修复
+## Notes: 修复冲级备料、入队与制作次数。输入 /btsfix 查看兼容状态。
+## Version: 1.0.0
+## RequiredDeps: Blackthornes_TS
+## OptionalDeps: Blackthornes_TS_zhCN
+
+Compatibility.lua
+RoadQueue.lua
+
